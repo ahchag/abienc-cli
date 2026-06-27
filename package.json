@@ -1,0 +1,16 @@
+{
+  "name": "abienc-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Encode EVM calldata from a JSON ABI and argument list.",
+  "type": "module",
+  "bin": {
+    "abienc": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "Nora Graham",
+  "license": "MIT"
+}
